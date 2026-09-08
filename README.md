@@ -123,10 +123,12 @@
  
 | | |
 |---|---|
-| **Web** | TypeScript · React · NestJS · Tailwind · shadcn/ui · Vite · Prisma |
-| **Mobile** | React Native · Expo · Convex |
-| **Desktop** | TypeScript · React · Tauri |
+| **Web** | TypeScript · React · NestJS · Tailwind · shadcn/ui · Vite · Convex/Postgres/SQLite |
+| **Mobile** | React Native · Expo · Convex/Postgres/SQLite |
+| **Desktop** | TypeScript · React · Tauri · Convex/Postgres/SQLite |
 | **CLI** | Go · Cobra · Bubble Tea |
+| **Backend** | TypeScript · NestJS · Convex · Prisma |
+| **Databases** | PostgreSQL · SQLite · Convex |
  
 <sub><code># TODO: stop starting new side projects</code></sub>
 
