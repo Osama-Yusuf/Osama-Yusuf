@@ -125,7 +125,7 @@
 |---|---|
 | **Web** | TypeScript · React · NestJS · Tailwind · shadcn/ui · Vite · Prisma |
 | **Mobile** | React Native · Expo · Convex |
-| **Desktop** | TypeScript · React · Electron |
+| **Desktop** | TypeScript · React · Tauri |
 | **CLI** | Go · Cobra · Bubble Tea |
  
 <sub><code># TODO: stop starting new side projects</code></sub>
