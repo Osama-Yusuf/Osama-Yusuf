@@ -121,11 +121,11 @@
 
 ## Side Quest Stack
  
-| | |
+| Area | Stack |
 |---|---|
-| **Web** | TypeScript · React · NestJS · Tailwind · shadcn/ui · Vite · Convex/Postgres/SQLite |
-| **Mobile** | React Native · Expo · Convex/Postgres/SQLite |
-| **Desktop** | TypeScript · React · Tauri · Convex/Postgres/SQLite |
+| **Web** | TypeScript · React · Tailwind · Shadcn/ui · Vite |
+| **Mobile** | TypeScript · React Native · Expo · NativeWind · React Native Reusables |
+| **Desktop** | TypeScript · React · Tauri · Tailwind · shadcn/ui · Vite |
 | **CLI** | Go · Cobra · Bubble Tea |
 | **Backend** | TypeScript · NestJS · Convex · Prisma |
 | **Databases** | PostgreSQL · SQLite · Convex |
