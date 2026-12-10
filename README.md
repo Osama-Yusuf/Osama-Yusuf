@@ -30,8 +30,6 @@ Most of my side projects start as a fix for something that bugs me. Two of them 
 
 **[Gravity](https://gravity-pull.vercel.app/)** is a kanban board I build for myself in the evenings: tasks, goals and notes in one place. It has a small CLI and an MCP server, so when I hand work to a coding agent it can look up the task and write back what it did. It also means my standup updates finally cover more than the day before.
 
-Smaller ones are pinned below.
-
 Away from the keyboard: running, landscape and abstract photography, psychology books and meditation.
 
 <sub><code># TODO: stop starting new side projects</code></sub>
