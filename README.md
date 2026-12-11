@@ -21,10 +21,10 @@ I write up real problems from work on [osamalabs.com](https://www.osamalabs.com/
 
 ### Tools
 
-- **AWS:** EKS, S3, Aurora, DocumentDB, ElastiCache, Lambda, Glue, Backup
+- **Kubernetes:** EKS, Karpenter, KEDA, Helm, Flux, ingress-nginx
+- **Data and serverless:** S3, Aurora, DocumentDB, ElastiCache, Glue, Lambda, AWS Backup
 - **Networking:** VPC, Transit Gateway, Route 53, CloudFront, Cloudflare
-- **Security:** IAM Identity Center, Security Hub, GuardDuty, Config, Vault
-- **Kubernetes:** Karpenter, KEDA, Helm, Flux, ingress-nginx
+- **Security:** IAM Identity Center, Security Hub, GuardDuty, AWS Config, Vault
 - **IaC and delivery:** Terraform, OpenTofu, Scalr, GitHub Actions, Octopus Deploy
 - **Monitoring and on-call:** Prometheus, Grafana, Mimir, CloudWatch, Pingdom, AllQuiet
 - **Before:** OpenShift, OpenStack, Ansible, Argo CD, Tekton, GitLab CI, Jenkins
