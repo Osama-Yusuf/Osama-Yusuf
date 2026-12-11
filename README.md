@@ -4,8 +4,10 @@ I work on the AWS and Kubernetes platform at [Easygenerator](https://www.easygen
 
 - **Kubernetes on EKS:** upgrades, node capacity with Karpenter, autoscaling with KEDA
 - **Infrastructure as code:** Terraform and OpenTofu across separate AWS accounts
+- **Delivery:** shared GitHub Actions workflows and Octopus Deploy releases
 - **Monitoring:** Prometheus, Grafana and CloudWatch, and the incidents they catch
 - **Security:** IAM, workload identity and secrets. I co-led our SOC 2 work
+- **Data and backups:** Aurora, DocumentDB and Valkey, with AWS Backup and S3 replication
 - **Cost:** spot capacity, autoscaling and storage lifecycle
 
 ### Writing
@@ -19,13 +21,13 @@ I write up real problems from work on [osamalabs.com](https://www.osamalabs.com/
 
 ### Tools
 
-**AWS:** EKS, S3, Aurora, DocumentDB, ElastiCache, Lambda, Glue, Backup<br>
-**Networking:** VPC, Transit Gateway, Route 53, CloudFront, Cloudflare<br>
-**Security:** IAM Identity Center, Security Hub, GuardDuty, Config, Vault<br>
-**Kubernetes:** Karpenter, KEDA, Helm, Flux, ingress-nginx<br>
-**IaC and delivery:** Terraform, OpenTofu, Scalr, GitHub Actions, Octopus Deploy<br>
-**Monitoring and on-call:** Prometheus, Grafana, Mimir, CloudWatch, Pingdom, AllQuiet<br>
-**Before:** OpenShift, OpenStack, Ansible, Argo CD, Tekton, GitLab CI, Jenkins
+- **AWS:** EKS, S3, Aurora, DocumentDB, ElastiCache, Lambda, Glue, Backup
+- **Networking:** VPC, Transit Gateway, Route 53, CloudFront, Cloudflare
+- **Security:** IAM Identity Center, Security Hub, GuardDuty, Config, Vault
+- **Kubernetes:** Karpenter, KEDA, Helm, Flux, ingress-nginx
+- **IaC and delivery:** Terraform, OpenTofu, Scalr, GitHub Actions, Octopus Deploy
+- **Monitoring and on-call:** Prometheus, Grafana, Mimir, CloudWatch, Pingdom, AllQuiet
+- **Before:** OpenShift, OpenStack, Ansible, Argo CD, Tekton, GitLab CI, Jenkins
 
 ### Off hours
 
