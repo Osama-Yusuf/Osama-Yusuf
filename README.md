@@ -19,8 +19,13 @@ I write up real problems from work on [osamalabs.com](https://www.osamalabs.com/
 
 ### Tools
 
-**Daily:** AWS (EKS, IAM, CloudWatch) · Kubernetes · Karpenter · KEDA · Helm · Flux · Terraform · OpenTofu · Vault · Prometheus · Grafana · GitHub Actions · Docker · Cloudflare<br>
-**Before:** OpenShift · OpenStack · Ansible · Argo CD · Tekton · GitLab CI · Jenkins
+**AWS:** EKS, S3, Aurora, DocumentDB, ElastiCache, Lambda, Glue, Backup<br>
+**Networking:** VPC, Transit Gateway, Route 53, CloudFront, Cloudflare<br>
+**Security:** IAM Identity Center, Security Hub, GuardDuty, Config, Vault<br>
+**Kubernetes:** Karpenter, KEDA, Helm, Flux, ingress-nginx<br>
+**IaC and delivery:** Terraform, OpenTofu, Scalr, GitHub Actions, Octopus Deploy<br>
+**Monitoring and on-call:** Prometheus, Grafana, Mimir, CloudWatch, Pingdom, AllQuiet<br>
+**Before:** OpenShift, OpenStack, Ansible, Argo CD, Tekton, GitLab CI, Jenkins
 
 ### Off hours
 
@@ -30,7 +35,7 @@ Most of my side projects start as a fix for something that bugs me. Two of them 
 
 **[Gravity](https://gravity-pull.vercel.app/)** is a kanban board I build for myself in the evenings: tasks, goals and notes in one place. It has a small CLI and an MCP server, so when I hand work to a coding agent it can look up the task and write back what it did. It also means my standup updates finally cover more than the day before.
 
-Away from the keyboard: running, landscape and abstract photography, psychology books and meditation.
+Outside work I run, play chess and take landscape and abstract photos. I also read psychology and self-development books and meditate.
 
 <sub><code># TODO: stop starting new side projects</code></sub>
 
